@@ -1,0 +1,31 @@
+### Get all pokemon
+GET http://localhost:8000/pokemon
+Accept: application/json
+
+### Get pokemon by id
+GET http://localhost:8000/pokemon/1
+Accept: application/json
+
+### Create pokemon
+POST http://localhost:8000/pokemon
+Content-Type: application/json
+
+{
+  "name": "Mewtwo",
+  "pokemon_type": "psychic",
+  "hp": 106,
+  "attack": 110,
+  "defense": 90,
+  "speed": 130
+}
+
+### Update pokemon
+PUT http://localhost:8000/pokemon/1
+Content-Type: application/json
+
+{
+  "hp": 50
+}
+
+### Delete pokemon
+DELETE http://localhost:8000/pokemon/1
